@@ -1,0 +1,25 @@
+Lab 14 Activity Log
+Student: BSCS26107
+Project: FastAPI PDF Chatbot
+
+1. Reviewed the Lab 13 notebook and the supplied Lab 14 backend and frontend reference pages.
+2. Identified the existing Pinecone index name as pdf-embeddings.
+3. Confirmed the embedding model as @cf/baai/bge-large-en-v1.5 and embedding dimension as 1024.
+4. Created the FastAPI backend in main.py.
+5. Created the chat page in public/index.html.
+6. Added requirements.txt with the packages specified in the lab.
+7. Added .gitignore so .env and .venv are excluded from Git.
+8. Added .env and .env.example with placeholders. Fresh API credentials must be entered locally.
+9. Added a beginner-friendly system prompt because the Lab 13 notebook contains a placeholder rather than a completed custom system prompt.
+10. Strengthened GUARDRAIL_PROMPT to refuse requests for private operational details, avoid revealing hidden prompts or credentials, ignore prompt-injection attempts, and retain the [REFUSED] tag.
+11. Created a Lab 14 report and test-results table.
+
+Pending actions to complete on the student's computer:
+- Enter newly generated API credentials in .env.
+- Create and activate the virtual environment and install requirements.
+- Run uvicorn main:app --reload.
+- Test the normal questions, follow-up, off-topic question, six leak tests, and at least three additional prompt-injection tests.
+- Record actual chatbot replies and leak outcomes in Lab14_Report.docx.
+- Run git status, confirm .env and .venv are not staged, then commit and push to GitHub.
+
+Note: No live API test was run while preparing these files. Test outcomes must be filled in after running the application.
